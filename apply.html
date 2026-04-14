@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application – MotionFrame Animation Studio Company</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            background: #0b0b0b;
+            font-family: Arial, sans-serif;
+            color: #e6e6e6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff7a00;
+            font-size: 42px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 12px rgba(255, 122, 0, 0.5);
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 40px;
+            color: #ffffff;
+            opacity: 0.9;
+        }
+
+        form {
+            max-width: 650px;
+            margin: auto;
+            background: rgba(20, 20, 20, 0.85);
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.7);
+            border: 1px solid rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+        }
+
+        label {
+            font-size: 16px;
+            color: #ff7a00;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="url"],
+        input[type="file"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.08);
+            color: #ffffff;
+            font-size: 15px;
+            outline: none;
+            transition: 0.25s ease;
+        }
+
+        input:focus,
+        textarea:focus {
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 0 10px rgba(255,122,0,0.4);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #ff7a00;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.25s ease;
+            box-shadow: 0 4px 12px rgba(255,122,0,0.4);
+        }
+
+        button:hover {
+            background: #ff8f26;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(255,122,0,0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>MotionFrame Animation Studio Company – Job Application</h1>
+    <h2 id="rankTitle">Applying for:</h2>
+
+    <!-- FORM WITH FORMSUBMIT -->
+    <form action="https://formsubmit.co/petertsegay13@gmail.com" method="POST" enctype="multipart/form-data">
+
+        <!-- SECURITY SETTINGS -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_subject" value="New Job Application Submitted">
+        <input type="hidden" name="_next" value="https://petersegay13-cloud.github.io/YOUR-REPO/success.html">
+
+        <!-- Full Name -->
+        <label>Full Name:</label>
+        <input type="text" name="Full Name" required>
+
+        <!-- Email -->
+        <label>Email Address:</label>
+        <input type="email" name="Email" required>
+
+        <!-- Phone -->
+        <label>Phone Number:</label>
+        <input type="text" name="Phone" required>
+
+        <!-- Portfolio -->
+        <label>Portfolio / Website Link:</label>
+        <input type="url" name="Portfolio">
+
+        <!-- Resume Upload -->
+        <label>Upload Resume (PDF):</label>
+        <input type="file" name="Resume" accept=".pdf" required>
+
+        <!-- Cover Letter -->
+        <label>Cover Letter:</label>
+        <textarea name="Cover Letter" rows="6" required></textarea>
+
+        <!-- Rank (auto-filled) -->
+        <input type="hidden" name="Rank" id="rankInput">
+
+        <!-- Submit -->
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+    <!-- SCRIPT: Read Rank From URL -->
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const rank = params.get("rank");
+
+        if (rank) {
+            document.getElementById("rankTitle").textContent = "Applying for: " + rank;
+            document.getElementById("rankInput").value = rank;
+        }
+    </script>
+
+</body>
+</html>
+

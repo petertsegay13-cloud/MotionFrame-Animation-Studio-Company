@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MotionFrame Animation Studio Company</title>
+    <style>
+        body {
+            margin: 0;
+            background: #e9e9e9;
+            font-family: Arial, sans-serif;
+        }
+
+        /* GLASS HEADER */
+        .topbar {
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .left-block {
+            display: flex;
+            flex-direction: column;
+            margin-left: 20px;
+        }
+
+        .logo-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* UPDATED STUDIO NAME */
+        .logo-title {
+            font-size: 38px;
+            font-weight: bold;
+            color: #ff7a00;
+            letter-spacing: 1.5px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+            max-width: 420px;
+            line-height: 1.2;
+        }
+
+        .logo-img {
+            width: 85px;
+            margin-top: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+        }
+
+        .roles {
+            font-size: 16px;
+            background: rgba(255,255,255,0.55);
+            padding: 10px 14px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .roles b {
+            color: #ff7a00;
+        }
+
+        /* Feature Films Button */
+        .feature-btn {
+            padding: 12px 28px;
+            background: #ff7a00;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-right: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: 0.25s ease;
+        }
+
+        .feature-btn:hover {
+            background: #ff8f26;
+            transform: translateY(-3px);
+        }
+
+        /* CINEMATIC FADE-IN */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1.4s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* DARK CINEMATIC DROPDOWN */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background: rgba(10, 10, 10, 0.92);
+            backdrop-filter: blur(10px);
+            min-width: 260px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+            padding: 10px 0;
+            z-index: 1000;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .dropdown-content a {
+            color: #e0e0e0;
+            padding: 12px 20px;
+            text-decoration: none;
+            display: block;
+            font-size: 15px;
+            transition: 0.25s ease;
+        }
+
+        .dropdown-content a:hover {
+            background: #ff7a00;
+            color: white;
+            padding-left: 28px;
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255,255,255,0.15);
+            margin: 6px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="topbar fade-in">
+
+        <div class="left-block">
+            <div class="logo-row">
+
+                <!-- TITLE + BALLOON LOGO STACK -->
+                <div style="display:flex; flex-direction:column;">
+                    <div class="logo-title">MotionFrame Animation Studio Company</div>
+
+                    <!-- BALLOON LOGO -->
+                    <img src="MVaH7wzL4eYHF9wpTNJrt.png"
+                         alt="MotionFrame Animation Studio Company Logo"
+                         class="logo-img">
+                </div>
+
+                <!-- ROLES -->
+                <div class="roles">
+                    <b>Peter Tsegay Tekeste</b> — CEO & Founder<br>
+                    <b>Zober Niaz</b> — President & Founder
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Feature Films Button -->
+        <a href="feature-films.html">
+            <button class="feature-btn">Feature Films</button>
+        </a>
+
+        <!-- Ranks Dropdown -->
+        <div class="dropdown">
+            <button class="feature-btn" id="rankBtn">Ranks ▼</button>
+
+            <div class="dropdown-content" id="rankMenu">
+
+                <!-- Leadership -->
+                <a href="apply.html?rank=CEO%20%26%20Founder">CEO & Founder</a>
+                <a href="apply.html?rank=Founder%20%26%20President">Founder & President</a>
+
+                <div class="divider"></div>
+
+                <!-- S-Tier -->
+                <a href="apply.html?rank=Chief%20Creative%20Director">Chief Creative Director</a>
+                <a href="apply.html?rank=Chief%20Technical%20Director">Chief Technical Director</a>
+                <a href="apply.html?rank=Studio%20Executive%20Producer">Studio Executive Producer</a>
+
+                <div class="divider"></div>
+
+                <!-- A-Tier -->
+                <a href="apply.html?rank=Lead%20Animator">Lead Animator</a>
+                <a href="apply.html?rank=Lead%20Technical%20Artist">Lead Technical Artist</a>
+                <a href="apply.html?rank=Lead%20Story%20Architect">Lead Story Architect</a>
+                <a href="apply.html?rank=Lead%20Modeler">Lead Modeler</a>
+                <a href="apply.html?rank=Lead%20Rigger">Lead Rigger</a>
+
+                <div class="divider"></div>
+
+                <!-- B-Tier -->
+                <a href="apply.html?rank=Senior%20Animator">Senior Animator</a>
+                <a href="apply.html?rank=Senior%20Modeler">Senior Modeler</a>
+                <a href="apply.html?rank=Senior%20Rigger">Senior Rigger</a>
+                <a href="apply.html?rank=Senior%20Compositor">Senior Compositor</a>
+                <a href="apply.html?rank=Senior%20Lighting%20Artist">Senior Lighting Artist</a>
+
+                <div class="divider"></div>
+
+                <!-- C-Tier -->
+                <a href="apply.html?rank=Animator">Animator</a>
+                <a href="apply.html?rank=Modeler">Modeler</a>
+                <a href="apply.html?rank=Rigger">Rigger</a>
+                <a href="apply.html?rank=Texture%20Artist">Texture Artist</a>
+                <a href="apply.html?rank=Compositor">Compositor</a>
+                <a href="apply.html?rank=Storyboard%20Artist">Storyboard Artist</a>
+
+                <div class="divider"></div>
+
+                <!-- D-Tier -->
+                <a href="apply.html?rank=Intern">Intern</a>
+                <a href="apply.html?rank=Apprentice">Apprentice</a>
+                <a href="apply.html?rank=Trainee">Trainee</a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT FOR DROPDOWN -->
+    <script>
+        const rankBtn = document.getElementById("rankBtn");
+        const rankMenu = document.getElementById("rankMenu");
+
+        rankBtn.addEventListener("click", () => {
+            rankMenu.style.display = rankMenu.style.display === "block" ? "none" : "block";
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!rankBtn.contains(e.target) && !rankMenu.contains(e.target)) {
+                rankMenu.style.display = "none";
+            }
+        });
+    </script>
+
+</body>
+</html>
+
+
+
+
